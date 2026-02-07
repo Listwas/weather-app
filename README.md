@@ -1,3 +1,5 @@
+preview website: https://umbrellaornot.netlify.app
+
 # weather app (react)
 
 simple weather forecast app built with react.
