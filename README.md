@@ -1,72 +1,34 @@
-preview website: https://umbrellaornot.netlify.app
+# Weather App
 
-# weather app (react)
+A semester project that shows current weather and five-day forecasts for a preset list of cities. Search the list, switch temperature units, or save cities to Favorites.
 
-simple weather forecast app built with react.
-created as a semester project for a frontend programming course.
+**[Open the live demo](https://umbrellaornot.netlify.app/)**
 
-## what it does
+![Current weather and five-day forecasts](docs/images/forecasts.png)
 
-* shows weather for multiple cities on the home page
-* displays:
+![Favorites page with a saved city](docs/images/favorites.png)
 
-  * current temperature
-  * weather condition (icon)
-  * 5-day forecast
-  * precipitation probability, type and amount
-  * wind speed and direction
-  * cloudiness
-* lets you:
+## Features
 
-  * search cities by name
-  * mark cities as favorites
-  * view favorites on a separate page
-  * change temperature units (°C / °F / K)
+- See temperature, wind, cloud cover, precipitation, and forecast summaries from OpenWeatherMap.
+- Filter cities by name and view favorites on a separate page.
+- Switch between Celsius, Fahrenheit, and Kelvin. The browser remembers your unit and favorites.
 
-## tech stack
+## Tech stack
 
-* react
-* react router
-* redux toolkit
-* axios
-* css (no ui libraries)
-* openweathermap api
+React, React Router, Redux Toolkit, Vite, CSS, and OpenWeatherMap.
 
-## state management
+## Run locally
 
-* redux is used for:
+Use Node.js 22.12 or newer. From the repository root, create a `.env.local` file with your OpenWeatherMap API key.
 
-  * global temperature unit
-  * favorite cities
-* selected unit and favorites are saved in `localStorage`
-* state is restored after page refresh
-
-## routing
-
-* `/` – home (all cities)
-* `/favorites` – favorite cities
-
-navigation handled with react router.
-
-## api
-
-weather data comes from the OpenWeatherMap API.
-the api key is stored in environment variables (not committed to the repo).
-
-example:
-
-```
+```dotenv
 VITE_WEATHER_API_KEY=your_api_key_here
 ```
 
-## running locally
-
-```
+```sh
 npm install
 npm run dev
 ```
 
-## notes
-
-this project focuses on functionality and clear structure rather than visual polish.
-all weather data is fetched dynamically from the api.
+Open [http://localhost:5173/](http://localhost:5173/). [Development notes](docs/DEVELOPMENT.md) cover routing, state, and the sample-data fallback.
