@@ -20,7 +20,7 @@ React, React Router, Redux Toolkit, Vite, CSS, and OpenWeatherMap.
 
 ## Run locally
 
-Use Node.js 22.12 or newer. From the repository root, create a `.env.local` file with your OpenWeatherMap API key.
+Use Node.js 22.12 or newer. From the repository root, create a `.env.local` file with a working OpenWeatherMap API key.
 
 ```dotenv
 VITE_WEATHER_API_KEY=your_api_key_here
@@ -31,4 +31,4 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173/](http://localhost:5173/). [Development notes](docs/DEVELOPMENT.md) cover routing, state, and the sample-data fallback.
+Open [http://localhost:5173/](http://localhost:5173/). [Development notes](docs/DEVELOPMENT.md) cover routing, state, and API behavior.
